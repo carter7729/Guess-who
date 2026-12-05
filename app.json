@@ -1,0 +1,35 @@
+
+
+{
+
+  "expo": {
+
+    "name": "Guess Who",
+
+    "slug": "guess-who",
+
+    "version": "1.0.0",
+
+    "orientation": "portrait",
+
+    "userInterfaceStyle": "dark",
+
+    "ios": {
+
+      "supportsTablet": true
+
+    },
+
+    "android": {
+
+      "adaptiveIcon": {
+
+        "backgroundColor": "#101014"
+
+      }
+
+    }
+
+  }
+
+}
